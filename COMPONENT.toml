@@ -14,3 +14,9 @@ depends_on = []
 status = "Implemented"
 test_evidence = "Compiles and passes AAA unit tests"
 next_milestone = "Hardware and runtime integration"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-gtk4"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-gtk4. Repo archived (reversible via unarchive)."
