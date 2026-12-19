@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gtk--maintenance
-description: Maintain SigmaOS-GTK- (system): GitHub repository has no published branch; component scope remains unclassified.
+description: "Maintain SigmaOS-GTK- (system): GitHub repository has no published branch; component scope remains unclassified."
 ---
 
 # SigmaOS-GTK- Maintenance & Parity Skill
