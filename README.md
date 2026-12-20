@@ -1,6 +1,18 @@
-# SigmaOS-GTK-
+# SigmaOS-GTK
 
-SigmaOS GitHub repository has no published branch; component scope remains unclassified..
+GTK integration component for SigmaOS — GTK theme/settings model.
+
+- **Category:** Desktop/UI
+- **Engine:** gtk
+- **Language:** Rust
+
+## Usage
+
+```sh
+cargo build && cargo test
+```
+
+Library component (`Component`/`ComponentError`) for GTK4 settings and theme state.
 
 ## Build & Test
 
@@ -8,3 +20,11 @@ SigmaOS GitHub repository has no published branch; component scope remains uncla
 cargo build
 cargo test
 ```
+
+Tests follow AAA pattern (`tests/integration_test.rs`).
+
+Part of the SigmaOS multi-repository component ecosystem.
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
