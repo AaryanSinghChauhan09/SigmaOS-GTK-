@@ -1,10 +1,10 @@
 # SigmaOS-GTK-
 
-GitHub repository has no published branch; component scope remains unclassified.
+Scaffold stub — consolidated into SigmaOS-gtk4.
 
 ## Overview
 
-`SigmaOS-GTK-` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-GTK-` — Scaffold stub — consolidated into SigmaOS-gtk4. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
