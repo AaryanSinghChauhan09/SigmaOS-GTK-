@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub repository has no published branch; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-gtk4
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-GTK-` · Version `0.1.0` · Kind `component` · Category `unclassified`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
