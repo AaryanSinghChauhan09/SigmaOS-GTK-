@@ -1,6 +1,6 @@
 # SigmaOS-GTK- Component Wiki
 
-GitHub repository has no published branch; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-gtk4
 
 ## Component contract
 
