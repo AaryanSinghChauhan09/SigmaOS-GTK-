@@ -1,6 +1,6 @@
 # SigmaOS-GTK-
 
-- **Description:** GitHub repository has no published branch; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-gtk4
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~140 non-empty LOC
 - **Tests:** `tests/` present

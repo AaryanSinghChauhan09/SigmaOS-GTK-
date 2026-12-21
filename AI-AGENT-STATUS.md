@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-GTK-
-- **Description:** GitHub repository has no published branch; component scope remains unclassified.
-- **Implementation:** Rust crate — 2 source file(s), ~140 LOC
+- **Description:** Scaffold stub — consolidated into SigmaOS-gtk4
+- **Implementation:** Rust — 3 source file(s), ~170 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
