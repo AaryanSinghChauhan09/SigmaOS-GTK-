@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-gtk4
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-gtk`, `sigmaos-gtk-`
 - **Maturity:** Implemented
 - **Language:** rust
 
