@@ -4,6 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 description = "Scaffold stub — consolidated into SigmaOS-gtk4"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
