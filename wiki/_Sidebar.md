@@ -1,6 +1,7 @@
 ## SigmaOS-GTK-
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-GTK- — Development Plan
 - [GTK-_Wiki](GTK-_Wiki.md) — SigmaOS-GTK- Component Wiki
 
 ## Fleet
