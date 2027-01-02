@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-gtk-"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-gtk" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_gtk" \
         "${STAGE}/usr/bin/sigmaos-gtk-"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-gtk-/copyright"
